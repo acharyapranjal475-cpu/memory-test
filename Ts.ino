@@ -199,6 +199,11 @@ void loop() {
 			display.display();
 			delay(1000);
 		}
+    for (int j = 0; j < num; j++) { //generates another random sequence
+      seqList[j] = random(1, 5);
+    }
+    delay(500);
+
     return;
 		}
 
